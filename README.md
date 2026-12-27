@@ -6,7 +6,7 @@ Repository ini berisi proyek pengembangan halaman web profil kampus **Politeknik
 
 ## Live Demo
 Website ini sudah di-deploy menggunakan GitHub Pages dan dapat diakses secara langsung di:  
-👉 **[Lihat Website Profil PENS](https://github.io)**
+👉 **[Lihat Website Profil PENS](https://pranatajunjungmegasaputra.github.io/BootstrapProfilWeb/)**
 
 ## Isi & Struktur File
 - `index.html` — Halaman utama website profil kampus PENS.
